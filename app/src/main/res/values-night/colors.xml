@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme colors -->
+    <color name="github_primary_dark">#AAC7FF</color>
+    <color name="github_primary_variant_dark">#004494</color>
+    <color name="github_secondary_dark">#C1C7CE</color>
+    <color name="github_accent_dark">#AAC7FF</color>
+    <color name="github_success_dark">#8CD49C</color>
+    <color name="github_warning_dark">#ffd33d</color>
+    <color name="github_danger_dark">#FFB4AB</color>
+    <color name="github_background_dark">#0d1117</color>
+    <color name="github_surface_dark">#161b22</color>
+    <color name="github_surface_variant_dark">#21262d</color>
+    <color name="github_on_background_dark">#f0f6fc</color>
+    <color name="github_on_surface_dark">#f0f6fc</color>
+    <color name="github_on_surface_variant_dark">#8b949e</color>
+    <color name="github_outline_dark">#30363d</color>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light theme for GitHub Trending App -->
+    <style name="Theme.GitHubTrending" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Light theme colors -->
+        <item name="android:colorPrimary">@color/github_primary</item>
+        <item name="android:colorPrimaryDark">@color/github_primary_variant</item>
+        <item name="android:colorAccent">@color/github_accent</item>
+        <item name="android:windowBackground">@color/github_background</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/github_primary</item>
+        
+        <!-- Text colors for light theme -->
+        <item name="android:textColorPrimary">@color/github_on_background</item>
+        <item name="android:textColorSecondary">@color/github_on_surface_variant</item>
+        
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/github_surface</item>
+        
+        <!-- Window flags for edge-to-edge -->
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o">true</item>
+    </style>
+</resources>
